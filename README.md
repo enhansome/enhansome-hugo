@@ -30,7 +30,7 @@ Hugo is a general-purpose website framework—written in Go—that generates sta
 
 ### Official
 
-* [GitHub](https://github.com/gohugoio/hugo) ⭐ 90,597 | 🐛 217 | 🌐 Go | 📅 2026-11-27
+* [GitHub](https://github.com/gohugoio/hugo) ⭐ 90,605 | 🐛 217 | 🌐 Go | 📅 2026-11-30
 * [Twitter](https://twitter.com/GoHugoIO)
 * [Website](https://gohugo.io/)
   * [News](https://gohugo.io/news/)
@@ -56,13 +56,13 @@ Hugo is a general-purpose website framework—written in Go—that generates sta
 
 ## Starters
 
-* [GitHub Actions for Hugo extended](https://github.com/peaceiris/actions-hugo) ⭐ 1,574 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-25
+* [GitHub Actions for Hugo extended](https://github.com/peaceiris/actions-hugo) ⭐ 1,573 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-30
 * [Victor Hugo (starter repo for using Webpack)](https://github.com/netlify/victor-hugo) ⚠️ Archived
 * [Hugo + Gulp starter project](https://github.com/jbrodriguez/hugulp) ⚠️ Archived
 * [Hugo Landing Page](https://github.com/ttntm/hugo-landing-page) ⭐ 124 | 🐛 3 | 🌐 HTML | 📅 2024-02-14 ([demo](https://awesome.ttntm.me))
 * [hugo-bin: Binary wrapper for Hugo](https://github.com/fenneclab/hugo-bin) ⭐ 97 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-13
 * [Hugo's Pipes functionality using TailwindCSS and PurgeCSS](https://github.com/budparr/hugopipes-tailwindcss) ⭐ 83 | 🐛 2 | 🌐 JavaScript | 📅 2020-05-06
-* [Docker Image for Hugo](https://github.com/cibuilds/hugo) ⭐ 64 | 🐛 3 | 🌐 Dockerfile | 📅 2026-11-17
+* [Docker Image for Hugo](https://github.com/cibuilds/hugo) ⭐ 64 | 🐛 3 | 🌐 Dockerfile | 📅 2026-11-30
 * [Hugo Webpack Boilerplate](https://github.com/vseventer/hugo-webpack-boilerplate) ⚠️ Archived
 * [GitHub Action to build Hugo site](https://github.com/lowply/build-hugo) ⭐ 35 | 🐛 1 | 🌐 Shell | 📅 2026-11-10
 * [Hugo Starter with Gulp Asset Pipeline, SVG Icons, partials for global components, metadata, and social.](https://github.com/rdwatters/hugo-starter) ⭐ 30 | 🐛 1 | 🌐 CSS | 📅 2018-04-24
@@ -88,14 +88,14 @@ Hugo is a general-purpose website framework—written in Go—that generates sta
 
 ## Projects using Hugo
 
-* [Bootstrap](https://getbootstrap.com/) [(repo)](https://github.com/twbs/bootstrap) ⭐ 175,120 | 🐛 229 | 🌐 JavaScript | 📅 2026-11-29
-* [Kubernetes](https://kubernetes.io/) [(repo)](https://github.com/kubernetes/website) ⭐ 5,449 | 🐛 1,295 | 🌐 HTML | 📅 2026-11-29
-* [Let's Encrypt](https://letsencrypt.org/) [(repo)](https://github.com/letsencrypt/website) ⭐ 915 | 🐛 61 | 🌐 HTML | 📅 2026-11-24
-* [Datadoghq](https://www.datadoghq.com/) [(repo)](https://github.com/DataDog/documentation) ⭐ 623 | 🐛 591 | 🌐 TypeScript | 📅 2026-11-29
+* [Bootstrap](https://getbootstrap.com/) [(repo)](https://github.com/twbs/bootstrap) ⭐ 175,123 | 🐛 246 | 🌐 JavaScript | 📅 2026-11-30
+* [Kubernetes](https://kubernetes.io/) [(repo)](https://github.com/kubernetes/website) ⭐ 5,449 | 🐛 1,274 | 🌐 HTML | 📅 2026-12-01
+* [Let's Encrypt](https://letsencrypt.org/) [(repo)](https://github.com/letsencrypt/website) ⭐ 915 | 🐛 61 | 🌐 HTML | 📅 2026-11-30
+* [Datadoghq](https://www.datadoghq.com/) [(repo)](https://github.com/DataDog/documentation) ⭐ 623 | 🐛 601 | 🌐 TypeScript | 📅 2026-12-01
 * [Forestry.io](https://forestry.io/) [(repo)](https://github.com/forestryio/forestry.io) ⭐ 286 | 🐛 47 | 🌐 HTML | 📅 2023-07-19
 * [Vote.gov](https://vote.gov/) [(repo)](https://github.com/18F/vote-gov) ⚠️ Archived
 * [statsandr.com](https://www.statsandr.com/) [(repo)](https://github.com/AntoineSoetewey/statsandr) ⭐ 42 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25
-* [SpotlightPA](https://www.spotlightpa.org/) [(repo)](https://github.com/spotlightpa/poor-richard) ⭐ 30 | 🐛 2 | 🌐 HTML | 📅 2026-11-28
+* [SpotlightPA](https://www.spotlightpa.org/) [(repo)](https://github.com/spotlightpa/poor-richard) ⭐ 30 | 🐛 2 | 🌐 HTML | 📅 2026-12-01
 * [Tomango](https://www.tomango.co.uk/) [(repo)](https://github.com/trys/tomango-2018) ⭐ 21 | 🐛 0 | 🌐 HTML | 📅 2018-09-28
 * [Rick Cogley Central](https://rick.cogley.info/) [(repo)](https://github.com/RickCogley/RCC-Hugo2015) ⚠️ Archived
 * [Cinematt](https://cinematt.photography) [(repo)](https://github.com/matfin/cinematt) ⚠️ Archived
@@ -136,7 +136,7 @@ Hugo is a general-purpose website framework—written in Go—that generates sta
 
 ## Articles
 
-* [Major Release for Hugo](https://github.com/spf13/hugo/releases/) ⭐ 90,597 | 🐛 217 | 🌐 Go | 📅 2026-11-27 - By Steve Francia.
+* [Major Release for Hugo](https://github.com/spf13/hugo/releases/) ⭐ 90,605 | 🐛 217 | 🌐 Go | 📅 2026-11-30 - By Steve Francia.
 * [A lightweight, fuzzy, client-side search template for Hugo](https://github.com/zwbetz-gh/hugo-client-side-search-template) ⭐ 24 | 🐛 0 | 🌐 JavaScript | 📅 2024-11-13 - By Zachary Betz.
 * [Hugo: Beyond the Defaults](https://npf.io/2014/08/hugo-beyond-the-defaults/) - By Nate Finch.
 * [6 Static Blog Generators That Aren't Jekyll](https://www.sitepoint.com/6-static-blog-generators-arent-jekyll/) - By David Turnbull, Sitepoint.
@@ -283,4 +283,4 @@ Found an awesome package, article, blog, video etc.? Send me a pull request! Jus
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
